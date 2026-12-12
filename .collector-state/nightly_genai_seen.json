@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:01:48.217265+09:00",
+  "updated": "2026-12-13T03:02:15.282511+09:00",
   "seen": [
     "Assets/why-language-models-hallucinate.pdf",
     "Clippings/oai_gpt-oss_model_card.pdf",
@@ -2397,6 +2397,7 @@
     "https://developer.nvidia.com/blog/running-av-reasoning-models-within-onboard-compute-and-latency-limits/",
     "https://developer.nvidia.com/blog/running-frontier-class-ai-models-across-8-nvidia-dgx-spark-nodes/",
     "https://developer.nvidia.com/blog/scaling-agentic-ai-factories-through-extreme-co-design-with-nvidia-bluefield/",
+    "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
     "https://developer.nvidia.com/blog/setting-a-world-record-for-moe-pre-training-on-nvidia-gb300-nvl72/",
     "https://developer.nvidia.com/blog/six-agent-harness-capabilities-for-higher-model-performance/",
     "https://developer.nvidia.com/blog/speed-up-image-generation-with-flux-3-image-klein-on-nvidia-blackwell-gpus/",
@@ -2571,6 +2572,7 @@
     "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
     "https://openai.com/index/hugging-face-model-evaluation-security-incident",
     "https://openai.com/index/introducing-chatgpt-financial-services",
+    "https://openai.com/index/introducing-gpt-6-3-astra",
     "https://openai.com/index/introducing-gpt-live",
     "https://openai.com/index/introducing-life-sci-bench",
     "https://openai.com/index/introducing-medchembench",
